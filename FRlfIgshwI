@@ -1,0 +1,10 @@
+```python
+import random
+
+students = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+random.shuffle(students)
+
+print("Random order of students:")
+for student in students:
+    print(student)
+```
